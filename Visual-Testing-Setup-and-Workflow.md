@@ -15,9 +15,7 @@ Test failure messages will generate messages like this:
     More info:      https://aka.ms/visual-test-utils
 ```
 
-You can copy/paste the suggested commands to run them. But first, you'll need to setup the `vdiff` and `vview` aliases, pointing to your preferred visual diff and image viewer utilities. 
-
-I suggest using Beyond Compare for these, as it handles directory and image diffs well. Beyond Compare isn't free, but its trial period is very generous (30 individual days of use, which need not be contiguous so it can last a long time) and it's cheap when that runs out. To configure `vdiff` and `vview` to use Beyond Compare:
+The intention is that you copy/paste the suggested commands to run them. But first, you'll need to setup the `vdiff` and `vview` aliases, pointing to your preferred visual diff and image viewer utilities. Beyond Compare is a good choice, as it handles directory and image diffs well. It isn't free, but its trial period is very generous (30 noncontiguous days of use, which can last a good while) and it's cheap when that runs out. To configure `vdiff` and `vview` to use Beyond Compare:
 
 - Install it from https://www.scootersoftware.com/download.php
 - Add aliases, as appropriate for your OS and shell. For instance, for PowerShell:
@@ -28,5 +26,4 @@ I suggest using Beyond Compare for these, as it handles directory and image diff
     Set-Alias vdiff "C:\Program Files\Beyond Compare 4\BCompare.exe"
     Set-Alias vview "C:\Program Files\Beyond Compare 4\BCompare.exe"
     ```
-
 
